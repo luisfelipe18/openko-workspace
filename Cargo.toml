@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "launcher",
+    "anticheat-stub"
+]
+resolver = "2"

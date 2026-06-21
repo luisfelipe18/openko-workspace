@@ -1,0 +1,16 @@
+[package]
+name = "launcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.34.3"
+egui_extras = { version = "0.34.3", features = ["image", "all_loaders"] }
+reqwest = "0.13.4"
+rust-ini = "0.21.3"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_derive = "1.0.228"
+serde_yaml = "0.9.34"
+suppaftp = { version = "9.0.0", features = ["tokio"] }
+tokio = { version = "1.52.3", features = ["fs", "io-util", "macros", "rt-multi-thread"] }
+zip = "8.6.0"

@@ -1,0 +1,22 @@
+# Rust
+target/
+**/*.rs.bk
+
+# OS
+.DS_Store
+
+# Executables
+openko-release/launcher
+openko-release/anticheat-stub
+anticheat-stub/target/
+**/*.exe
+
+# Config / Temp files
+config.yaml
+Option.ini
+openko-release/config.yaml
+openko-release/Option.ini
+
+# Archives
+*.zip
+patch*.zip
